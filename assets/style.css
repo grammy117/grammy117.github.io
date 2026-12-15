@@ -82,16 +82,17 @@ main {
 }
 
 figure { margin: 0; }
-/* crimson loading-screen style frame (all drawn in the inline SVG) */
+/* dark maroon profile-style frame (all drawn in the inline SVG) */
 .portrait { position: relative; }
 .gm-frame {
   display: block;
   width: 100%;
   height: auto;
   overflow: visible;
-  filter: drop-shadow(0 18px 26px rgba(70, 8, 24, .38)) drop-shadow(0 0 14px rgba(209, 26, 42, .22));
+  filter: drop-shadow(0 18px 28px rgba(60, 12, 38, .45)) drop-shadow(0 0 12px rgba(165, 80, 122, .25));
 }
-.gm-name { font-family: var(--serif); font-size: 19px; fill: #f3ecdc; letter-spacing: .02em; }
+.gm-name { font-family: var(--serif); font-size: 21px; font-weight: bold; fill: #f6e9ef; letter-spacing: .02em; }
+.gm-sub { font-family: var(--serif); font-size: 13px; fill: #bfa2b1; }
 .gm-id { font-family: var(--mono); font-size: 10px; fill: #a9a4b8; letter-spacing: .08em; }
 figcaption {
   margin-top: 1.2rem;
@@ -344,3 +345,8 @@ section.paper p.links {
 @media (max-width: 760px) {
   .project { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
 }
+
+ul.paper-list { margin: 0 0 .8rem; padding-left: 1.4rem; }
+ul.paper-list li { margin-bottom: .25rem; }
+ul.paper-list li::marker { color: var(--glory); }
+.project { scroll-margin-top: 5rem; }

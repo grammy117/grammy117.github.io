@@ -56,132 +56,138 @@
       <div class="hero">
         <figure>
           <div class="portrait">
-            <svg class="gm-frame" viewBox="0 0 300 532" role="img" aria-labelledby="gm-title">
-              <title id="gm-title">Graham in black oval sunglasses, in a crimson game-style loading screen frame</title>
+            <svg class="gm-frame" viewBox="0 0 300 564" role="img" aria-labelledby="gm-title">
+              <title id="gm-title">Graham in black oval sunglasses, in a dark maroon game-style profile frame</title>
               <defs>
-                <linearGradient id="gm-red" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#ff9a9a"/>
-                  <stop offset=".3" stop-color="#e3243a"/>
-                  <stop offset=".62" stop-color="#860b1c"/>
-                  <stop offset=".85" stop-color="#c9182f"/>
-                  <stop offset="1" stop-color="#ff6470"/>
+                <!-- cool maroon metal -->
+                <linearGradient id="mm-metal" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#f2cfdc"/>
+                  <stop offset=".22" stop-color="#a5507a"/>
+                  <stop offset=".5" stop-color="#4b1634"/>
+                  <stop offset=".78" stop-color="#8f4069"/>
+                  <stop offset="1" stop-color="#e9bccd"/>
                 </linearGradient>
-                <linearGradient id="gm-red-h" x1="0" y1="0" x2="1" y2="0">
-                  <stop offset="0" stop-color="#7a0918"/>
-                  <stop offset=".5" stop-color="#ff4a5c"/>
-                  <stop offset="1" stop-color="#7a0918"/>
+                <linearGradient id="mm-metal-v" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#e9bccd"/>
+                  <stop offset=".3" stop-color="#9a4772"/>
+                  <stop offset=".65" stop-color="#3f1029"/>
+                  <stop offset="1" stop-color="#b8628c"/>
                 </linearGradient>
-                <linearGradient id="gm-steel" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0" stop-color="#9aa0ad"/>
-                  <stop offset=".35" stop-color="#3d404b"/>
-                  <stop offset=".6" stop-color="#1d1e26"/>
-                  <stop offset="1" stop-color="#727885"/>
+                <linearGradient id="mm-body" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#2e1022"/>
+                  <stop offset=".55" stop-color="#1c0914"/>
+                  <stop offset="1" stop-color="#10050b"/>
                 </linearGradient>
-                <linearGradient id="gm-body" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#262833"/>
-                  <stop offset="1" stop-color="#0c0d12"/>
+                <linearGradient id="mm-flame" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#e58aab"/>
+                  <stop offset=".45" stop-color="#9c2552"/>
+                  <stop offset="1" stop-color="#3e0820"/>
                 </linearGradient>
-                <linearGradient id="gm-fade" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#0e0f15" stop-opacity="0"/>
-                  <stop offset="1" stop-color="#0e0f15" stop-opacity="1"/>
-                </linearGradient>
-                <radialGradient id="gm-gem" cx=".5" cy=".4" r=".6">
-                  <stop offset="0" stop-color="#ffd0d4"/>
-                  <stop offset=".35" stop-color="#ff3346"/>
-                  <stop offset="1" stop-color="#5e0612"/>
+                <radialGradient id="mm-gem" cx=".45" cy=".35" r=".7">
+                  <stop offset="0" stop-color="#ffffff"/>
+                  <stop offset=".25" stop-color="#cdbfff"/>
+                  <stop offset=".6" stop-color="#6c4fd8"/>
+                  <stop offset="1" stop-color="#22145e"/>
                 </radialGradient>
-                <filter id="gm-glow" x="-50%" y="-50%" width="200%" height="200%">
-                  <feGaussianBlur stdDeviation="3" result="b"/>
-                  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                <filter id="mm-glow" x="-60%" y="-60%" width="220%" height="220%">
+                  <feGaussianBlur stdDeviation="2.4" result="b"/>
+                  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
                 </filter>
-                <clipPath id="gm-photo">
-                  <polygon points="20,62 32,50 268,50 280,62 280,398 20,398"/>
-                </clipPath>
-                <g id="gm-wing">
-                  <!-- red blade behind, steel blade in front: red reads as the upper edge -->
-                  <polygon fill="url(#gm-red)" stroke="#2a060c" stroke-width=".8"
-                    points="138,40 112,27 78,25 44,14 6,4 0,30 10,54 22,40"/>
-                  <polygon fill="url(#gm-red)" stroke="#2a060c" stroke-width=".8" points="34,20 26,0 54,20"/>
-                  <polygon fill="url(#gm-red)" stroke="#2a060c" stroke-width=".8" points="84,27 82,10 102,28"/>
-                  <polygon fill="url(#gm-steel)" stroke="#0b0b10" stroke-width=".8"
-                    points="132,41 104,33 70,31 36,22 12,18 6,34 14,48 24,41"/>
-                  <polyline fill="none" stroke="#ff7b86" stroke-width=".8" stroke-opacity=".8"
-                    points="128,38 102,30 68,28 36,19 14,15"/>
-                  <!-- bottom corner flare -->
-                  <polygon fill="url(#gm-red)" stroke="#2a060c" stroke-width=".8"
-                    points="10,470 0,524 44,516 26,510 16,496"/>
-                  <polygon fill="url(#gm-steel)" stroke="#0b0b10" stroke-width=".8"
-                    points="10,486 6,516 34,512 20,506 14,496"/>
-                  <!-- side tab where photo meets nameplate -->
-                  <polygon fill="url(#gm-red)" stroke="#2a060c" stroke-width=".8" points="4,384 24,398 4,412 10,398"/>
+                <clipPath id="mm-photo"><circle cx="150" cy="190" r="83"/></clipPath>
+                <g id="mm-half">
+                  <!-- faint antler shapes in the background -->
+                  <g fill="none" stroke="#3a1229" stroke-linecap="round" opacity=".75">
+                    <path stroke-width="9" d="M118,120 C96,82 70,62 34,48"/>
+                    <path stroke-width="7" d="M104,150 C80,128 58,126 38,140"/>
+                    <path stroke-width="6" d="M84,92 C76,74 72,60 74,44"/>
+                    <path stroke-width="7" d="M84,230 C62,250 50,282 46,330"/>
+                  </g>
+                  <!-- crest horn hugging the medallion -->
+                  <path fill="url(#mm-metal)" stroke="#12060d" stroke-width=".8"
+                    d="M62,232 C34,190 36,138 72,104 C62,146 70,186 96,212 Z"/>
+                  <path fill="none" stroke="#f2cfdc" stroke-opacity=".55" stroke-width=".8"
+                    d="M64,214 C48,184 50,146 68,118"/>
+                  <!-- flames at the lower corner -->
+                  <g fill="url(#mm-flame)" filter="url(#mm-glow)">
+                    <polygon points="18,404 8,446 22,438"/>
+                    <polygon points="18,452 4,506 26,486"/>
+                    <polygon points="34,494 20,550 50,514"/>
+                    <polygon points="70,514 64,548 86,522"/>
+                  </g>
+                  <path fill="none" stroke="#c23a6c" stroke-width="1.3" filter="url(#mm-glow)"
+                    d="M22,360 C14,400 16,450 40,496"/>
+                  <!-- inner curl near the bottom -->
+                  <path fill="none" stroke="url(#mm-metal)" stroke-width="2"
+                    d="M40,470 C52,500 84,512 110,516 C126,518 140,524 150,536"/>
+                  <circle cx="40" cy="470" r="3" fill="url(#mm-metal)"/>
                 </g>
-                <rect id="gm-slot" width="22" height="22" rx="2" fill="#15161d" stroke="url(#gm-steel)" stroke-width="1.6"/>
+                <g id="mm-rune">
+                  <circle r="12.5" fill="#12070e" stroke="#e0457c" stroke-width="2" filter="url(#mm-glow)"/>
+                  <circle r="12.5" fill="none" stroke="url(#mm-metal)" stroke-width="1"/>
+                </g>
+                <circle id="mm-slot" r="18" fill="#120910" stroke="url(#mm-metal)" stroke-width="2"/>
               </defs>
 
-              <!-- body -->
-              <polygon fill="url(#gm-body)" stroke="url(#gm-steel)" stroke-width="4"
-                points="22,40 278,40 290,52 290,500 276,514 24,514 10,500 10,52"/>
+              <!-- panel -->
+              <path fill="url(#mm-body)" stroke="url(#mm-metal-v)" stroke-width="3.5"
+                d="M16,24 H284 V500 C284,511 268,517 240,521 C210,537 180,538 150,560 C120,538 90,537 60,521 C32,517 16,511 16,500 Z"/>
+              <path fill="none" stroke="url(#mm-metal-v)" stroke-width="1" opacity=".7"
+                d="M27,38 H273 V494 C273,502 262,508 238,511 C208,525 178,527 150,544 C122,527 92,525 62,511 C38,508 27,502 27,494 Z"/>
 
-              <!-- photo + fade into nameplate -->
-              <image href="assets/grammy.jpg" x="20" y="50" width="260" height="348"
-                preserveAspectRatio="xMidYMid slice" clip-path="url(#gm-photo)"/>
-              <rect x="20" y="318" width="260" height="80" fill="url(#gm-fade)"/>
-              <rect x="20" y="397.5" width="260" height="106.5" fill="#0e0f15"/>
+              <use href="#mm-half"/>
+              <use href="#mm-half" transform="translate(300,0) scale(-1,1)"/>
 
-              <!-- inner crimson hairline -->
-              <polygon fill="none" stroke="url(#gm-red)" stroke-width="1.3"
-                points="20,62 32,50 268,50 280,62 280,494 270,504 30,504 20,494"/>
+              <!-- top knob -->
+              <circle cx="150" cy="24" r="8" fill="#12070e" stroke="url(#mm-metal)" stroke-width="2.4"/>
+              <circle cx="150" cy="24" r="3" fill="#e8336f" filter="url(#mm-glow)"/>
 
-              <!-- nameplate -->
-              <text x="150" y="423" text-anchor="middle" class="gm-name">Graham</text>
-              <g transform="translate(0,437)">
-                <use href="#gm-slot" x="56"/>
-                <g transform="translate(67,11)" fill="none" stroke="#c9d3e6" stroke-width="1.3">
-                  <rect x="-5" y="-5" width="10" height="10" rx="1"/>
-                  <path d="M-2.5,-5v-3M2.5,-5v-3M-2.5,5v3M2.5,5v3M-5,-2.5h-3M-5,2.5h-3M5,-2.5h3M5,2.5h3"/>
-                </g>
-                <use href="#gm-slot" x="84"/>
-                <g transform="translate(95,11)" fill="none" stroke="#c9d3e6" stroke-width="1.3">
-                  <path d="M-7,6 L-5,-6 H5 L7,6 Z"/><rect x="-3.5" y="-4" width="7" height="6" rx="1"/>
-                </g>
+              <!-- level pill -->
+              <rect x="119" y="46" width="62" height="20" rx="10" fill="#0e060b" stroke="url(#mm-metal)" stroke-width="1"/>
+              <path d="M139,52 A5,5 0 1 0 139,60" fill="none" stroke="#b9a7f5" stroke-width="1.8" stroke-linecap="round" transform="translate(-4,0)"/>
+              <text x="157" y="60.5" text-anchor="middle" class="gm-id" style="font-size:11px;fill:#efe1e8">117</text>
 
-                <circle cx="150" cy="11" r="19" fill="#15161d" stroke="url(#gm-red)" stroke-width="2.4"/>
-                <use href="#morning-glory" x="134" y="-5" width="32" height="32"/>
+              <!-- medallion -->
+              <image href="assets/grammy.jpg" x="66" y="106" width="168" height="168"
+                preserveAspectRatio="xMidYMid slice" clip-path="url(#mm-photo)"/>
+              <circle cx="150" cy="190" r="83" fill="none" stroke="#0b0509" stroke-width="2"/>
+              <circle cx="150" cy="190" r="87" fill="none" stroke="url(#mm-metal)" stroke-width="6"/>
+              <circle cx="150" cy="190" r="92" fill="none" stroke="#e8336f" stroke-width=".9" stroke-opacity=".7"/>
 
-                <use href="#gm-slot" x="194"/>
-                <polygon transform="translate(205,11)" fill="#ffd34d" stroke="#8a5a00" stroke-width=".6"
-                  points="2,-8 -5,1 -0.5,1 -2,8 5,-1 0.5,-1"/>
-                <use href="#gm-slot" x="222"/>
-                <g transform="translate(233,12)" fill="none" stroke="#c9d3e6" stroke-width="1.3">
-                  <rect x="-7" y="-5" width="14" height="10" rx="1.5"/>
-                  <path d="M-3,-5 L-6,-9 M3,-5 L6,-9"/>
-                </g>
+              <!-- runes -->
+              <g transform="translate(150,98)"><use href="#mm-rune"/>
+                <path d="M0,-6 V6 M-4,-2 L0,-6 L4,-2" fill="none" stroke="#ffd1df" stroke-width="1.6" stroke-linecap="round"/></g>
+              <g transform="translate(76,134)"><use href="#mm-rune"/>
+                <path d="M-4,6 L1,-6 M-1,-1 L4,6" fill="none" stroke="#ffd1df" stroke-width="1.6" stroke-linecap="round"/></g>
+              <g transform="translate(224,134)"><use href="#mm-rune"/>
+                <path d="M4,-5 H-4 L1,0 L-4,5 H4" fill="none" stroke="#ffd1df" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></g>
+
+              <!-- gem under the medallion -->
+              <path fill="url(#mm-metal)" d="M118,266 Q150,292 182,266 L176,276 Q150,298 124,276 Z"/>
+              <polygon fill="url(#mm-gem)" filter="url(#mm-glow)" points="150,262 165,283 150,306 135,283"/>
+              <polygon fill="#ffffff" opacity=".55" points="150,268 155,281 150,290 145,281"/>
+
+              <!-- name + title -->
+              <text x="150" y="340" text-anchor="middle" class="gm-name">Graham</text>
+              <text x="150" y="362" text-anchor="middle" class="gm-sub">Abstraction City</text>
+
+              <!-- icons -->
+              <use href="#mm-slot" x="98" y="410"/>
+              <g transform="translate(98,410)" fill="none" stroke="#e3c9d6" stroke-width="1.3">
+                <rect x="-5.5" y="-5.5" width="11" height="11" rx="1"/>
+                <path d="M-2.5,-5.5v-3M2.5,-5.5v-3M-2.5,5.5v3M2.5,5.5v3M-5.5,-2.5h-3M-5.5,2.5h-3M5.5,-2.5h3M5.5,2.5h3"/>
               </g>
-              <text x="150" y="486" text-anchor="middle" class="gm-id">grammy#EECS</text>
+              <use href="#mm-slot" x="150" y="410"/>
+              <use href="#morning-glory" x="134" y="394" width="32" height="32"/>
+              <use href="#mm-slot" x="202" y="410"/>
+              <g transform="translate(202,410)" fill="none" stroke="#e3c9d6" stroke-width="1.3">
+                <path d="M-7.5,6.5 L-5.5,-6.5 H5.5 L7.5,6.5 Z"/><rect x="-3.5" y="-4.5" width="7" height="6.5" rx="1"/>
+              </g>
 
-              <!-- wings + flares, mirrored -->
-              <use href="#gm-wing"/>
-              <use href="#gm-wing" transform="translate(300,0) scale(-1,1)"/>
+              <text x="150" y="466" text-anchor="middle" class="gm-id">grammy#EECS</text>
 
-              <!-- top trim -->
-              <polygon fill="url(#gm-red-h)" points="40,40 260,40 252,45 48,45"/>
-
-              <!-- bottom trim + ornament -->
-              <polygon fill="url(#gm-red-h)" points="44,509 256,509 264,514 36,514"/>
-              <polygon fill="url(#gm-red)" stroke="#2a060c" stroke-width=".8"
-                points="114,508 150,530 186,508 172,504 150,516 128,504"/>
-              <polygon fill="url(#gm-gem)" filter="url(#gm-glow)" points="150,506 158,512 150,520 142,512"/>
-
-              <!-- crest -->
-              <polygon fill="url(#gm-steel)" stroke="#0b0b10" stroke-width="1"
-                points="126,22 108,14 112,36 130,48"/>
-              <polygon fill="url(#gm-steel)" stroke="#0b0b10" stroke-width="1"
-                points="174,22 192,14 188,36 170,48"/>
-              <polygon fill="url(#gm-steel)" stroke="url(#gm-red)" stroke-width="2.2"
-                points="150,2 175,21 171,45 150,64 129,45 125,21"/>
-              <polygon fill="url(#gm-gem)" filter="url(#gm-glow)"
-                points="150,11 166,24 163,42 150,54 137,42 134,24"/>
-              <polygon fill="#ffe1e4" opacity=".7" points="150,18 155,28 150,40 145,28"/>
+              <!-- bottom ornament -->
+              <polygon fill="url(#mm-flame)" filter="url(#mm-glow)" points="150,504 157,530 150,562 143,530"/>
+              <polygon fill="url(#mm-gem)" filter="url(#mm-glow)" points="150,516 155,524 150,532 145,524"/>
             </svg>
           </div>
           <figcaption><b>Figure 1.</b> Me, happily in my sunglasses.</figcaption>
