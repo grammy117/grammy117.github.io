@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Learning · grammy</title>
+    <meta name="description" content="Classes and resources Graham Anderson has learned from.">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dreampulse/computer-modern-web-font@master/font/Serif/cmun-serif.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dreampulse/computer-modern-web-font@master/font/Typewriter/cmun-typewriter.css">
+    <link rel="stylesheet" href="assets/style.css">
+  </head>
+  <body>
+    <!-- reusable morning glory -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <radialGradient id="glory" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#fff8e6"/>
+          <stop offset="14%" stop-color="#fdf2fb"/>
+          <stop offset="34%" stop-color="#f3d9f2"/>
+          <stop offset="60%" stop-color="#8f74e6"/>
+          <stop offset="100%" stop-color="#3b2a8c"/>
+        </radialGradient>
+        <symbol id="morning-glory" viewBox="-50 -50 100 100">
+          <path fill="url(#glory)"
+            d="M0,-48 Q28,-48 42,-17 Q55,12 30,38 Q8,55 -18,44 Q-48,32 -47,4 Q-46,-30 -20,-43 Q-10,-48 0,-48 Z"/>
+          <g stroke="#ffffff" stroke-opacity=".7" stroke-width="2.2" stroke-linecap="round">
+            <line x1="0" y1="0" x2="0" y2="-40"/>
+            <line x1="0" y1="0" x2="38" y2="-12"/>
+            <line x1="0" y1="0" x2="23" y2="33"/>
+            <line x1="0" y1="0" x2="-23" y2="33"/>
+            <line x1="0" y1="0" x2="-38" y2="-12"/>
+          </g>
+          <circle r="6" fill="#fff4cf"/>
+        </symbol>
+      </defs>
+    </svg>
+
+    <nav>
+      <div class="nav-inner">
+        <a class="brand" href="/">
+          <svg><use href="#morning-glory"/></svg>
+          grammy
+        </a>
+        <div class="nav-links">
+          <a href="/">about</a>
+          <a href="learning.html" aria-current="page">learning</a>
+          <span class="soon" title="coming soon">things i've worked on</span>
+          <span class="soon" title="coming soon">writing</span>
+          <a href="https://github.com/grammy117">github</a>
+          <a href="https://www.linkedin.com/in/graham-anderson-524664268/">linkedin</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="narrow">
+      <header class="page-head">
+        <span class="wip"><span class="dot"></span>work in progress &middot; more to come</span>
+        <h1>Learning</h1>
+        <p class="lede">A running list of where I've picked things up, in class and otherwise.</p>
+      </header>
+
+      <section class="paper" id="classes">
+        <h3><span class="num">1</span>Classes</h3>
+        <div class="card table-card">
+          <table class="booktabs">
+            <caption><b>Table 1.</b> Classes I've taken at Berkeley.</caption>
+            <thead>
+              <tr><th>Course</th><th>Topic</th><th>Notes</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="course">CS 61A/B/C</td>
+                <td class="topic">Programs, data structures, machine structures</td>
+                <td>The 61 series. Where it all started.</td>
+              </tr>
+              <tr>
+                <td class="course">EECS 151</td>
+                <td class="topic">Digital design &amp; integrated circuits</td>
+                <td>Built a 3-stage pipelined CPU and learned logic design.</td>
+              </tr>
+              <tr>
+                <td class="course">CS 152</td>
+                <td class="topic">Computer architecture</td>
+                <td>One of my favorite classes. It felt like a game, or a puzzle: abstraction city,
+                  in a fun way. Also, &ldquo;architecture&rdquo; is just a cool word for the field.</td>
+              </tr>
+              <tr>
+                <td class="course">CS 162</td>
+                <td class="topic">Operating systems</td>
+                <td>Learned a lot. Un-vibecoded myself a bit.</td>
+              </tr>
+              <tr>
+                <td class="course">Bringup</td>
+                <td class="topic">Chip bring-up</td>
+                <td>Did some formal verification.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="paper" id="resources">
+        <h3><span class="num">2</span>Online resources</h3>
+
+        <h4><span class="num">2.1</span>YouTube</h4>
+        <div class="yt-grid">
+          <a class="card yt-card" href="https://www.youtube.com/@3blue1brown">
+            <h5>3Blue1Brown</h5>
+            <div class="tags"><span class="tag">math</span><span class="tag">ml</span></div>
+            <p>Math, animated. Makes hard ideas feel obvious.</p>
+          </a>
+          <a class="card yt-card" href="https://www.youtube.com/@Computerphile">
+            <h5>Computerphile</h5>
+            <div class="tags"><span class="tag">cs</span></div>
+            <p>CS concepts explained by the people who work on them.</p>
+          </a>
+          <a class="card yt-card" href="https://www.youtube.com/@numberphile">
+            <h5>Numberphile</h5>
+            <div class="tags"><span class="tag">math</span></div>
+            <p>Numbers, puzzles, and fun math.</p>
+          </a>
+          <a class="card yt-card" href="https://www.youtube.com/@Asianometry">
+            <h5>Asianometry</h5>
+            <div class="tags"><span class="tag">business</span><span class="tag">semiconductors</span><span class="tag">entertainment</span></div>
+            <p>Deep dives on the chip industry and the companies behind it.</p>
+          </a>
+          <a class="card yt-card" href="https://www.youtube.com/@BitLemon">
+            <h5>BitLemon</h5>
+            <div class="tags"><span class="tag">short form</span><span class="tag">review</span></div>
+            <p>Typically things I already know, but a fun review.</p>
+          </a>
+        </div>
+
+        <h4><span class="num">2.2</span>Everything else</h4>
+        <p class="soon-note">Coming soon.</p>
+      </section>
+    </main>
+
+    <footer>
+      <svg><use href="#morning-glory"/></svg>
+      &copy; 2026 Graham Anderson &middot; more soon
+    </footer>
+  </body>
+</html>
