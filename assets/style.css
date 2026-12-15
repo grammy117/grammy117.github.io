@@ -82,22 +82,9 @@ main {
 }
 
 figure { margin: 0; }
-/* photo inside the frame artwork: the frame PNG sits on top, photo fills its opening */
-.portrait {
-  position: relative;
-  aspect-ratio: 683 / 1194;
-  filter: drop-shadow(0 1px 1.5px rgba(20, 10, 50, .45)) drop-shadow(0 16px 24px rgba(40, 20, 100, .3));
-}
-.portrait-photo {
-  position: absolute;
-  left: 5.9%;
-  top: 4.4%;
-  width: 91.5%;
-  height: 93.5%;
-  object-fit: cover;
-  object-position: 50% 40%;
-}
-.portrait-frame { position: absolute; inset: 0; width: 100%; height: 100%; }
+/* framed portrait (single image, transparent outside the frame) */
+.portrait { filter: drop-shadow(0 1px 1.5px rgba(20, 10, 50, .4)) drop-shadow(0 16px 24px rgba(40, 20, 100, .28)); }
+.portrait img { display: block; width: 100%; height: auto; }
 figcaption {
   margin-top: 1.2rem;
   font-size: .85rem;
