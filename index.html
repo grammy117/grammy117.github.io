@@ -3,11 +3,333 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>grammy117</title>
+    <title>Graham Anderson · grammy</title>
+    <meta name="description" content="Graham Anderson — EECS at UC Berkeley. Work in progress.">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dreampulse/computer-modern-web-font@master/font/Serif/cmun-serif.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dreampulse/computer-modern-web-font@master/font/Typewriter/cmun-typewriter.css">
+    <style>
+      :root {
+        --paper: #fcfbff;
+        --ink: #1d1a2b;
+        --muted: #5f5a75;
+        --line: #e6e1f5;
+        --glory-deep: #3b2a8c;   /* morning glory edge */
+        --glory: #6c4fd8;        /* violet */
+        --glory-soft: #b9a7f5;
+        --glory-pink: #f3d9f2;   /* throat */
+        --serif: "Computer Modern Serif", "Latin Modern Roman", Georgia, serif;
+        --mono: "Computer Modern Typewriter", ui-monospace, Menlo, monospace;
+      }
+
+      * { box-sizing: border-box; }
+
+      html, body { margin: 0; }
+
+      body {
+        font-family: var(--serif);
+        color: var(--ink);
+        background:
+          radial-gradient(60rem 30rem at 85% -10%, rgba(108, 79, 216, .16), transparent 70%),
+          radial-gradient(40rem 25rem at -10% 20%, rgba(243, 217, 242, .55), transparent 70%),
+          linear-gradient(var(--line) 1px, transparent 1px) 0 0 / 32px 32px,
+          linear-gradient(90deg, var(--line) 1px, transparent 1px) 0 0 / 32px 32px,
+          var(--paper);
+        background-attachment: fixed;
+        font-size: 18px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a { color: var(--glory); text-decoration: none; }
+      a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+      /* ---------- nav ---------- */
+      nav {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        background: rgba(252, 251, 255, .72);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav-inner {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: .8rem 1.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-family: var(--mono);
+        font-size: .9rem;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: .5rem;
+        color: var(--ink);
+        font-weight: bold;
+      }
+      .brand svg { width: 22px; height: 22px; }
+      .nav-links { display: flex; gap: 1.4rem; align-items: center; }
+      .nav-links a { color: var(--muted); }
+      .nav-links a:hover { color: var(--glory); }
+      .nav-links .soon { opacity: .5; cursor: default; }
+      .nav-links .soon:hover { text-decoration: none; color: var(--muted); }
+
+      /* ---------- hero ---------- */
+      main {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 4.5rem 1.5rem 3rem;
+      }
+
+      .hero {
+        display: grid;
+        grid-template-columns: 320px minmax(0, 1fr);
+        gap: 3.5rem;
+        align-items: start;
+      }
+
+      figure { margin: 0; }
+      .portrait {
+        position: relative;
+        border-radius: 18px;
+        padding: 6px;
+        background: linear-gradient(140deg, var(--glory-pink), var(--glory-soft) 45%, var(--glory-deep));
+        box-shadow: 0 20px 50px -20px rgba(59, 42, 140, .45);
+      }
+      .portrait img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 3 / 4;
+        object-fit: cover;
+        border-radius: 13px;
+      }
+      .portrait .bloom {
+        position: absolute;
+        width: 74px;
+        height: 74px;
+        right: -26px;
+        bottom: -26px;
+        filter: drop-shadow(0 6px 14px rgba(59, 42, 140, .35));
+      }
+      figcaption {
+        margin-top: 1.1rem;
+        font-size: .85rem;
+        color: var(--muted);
+        text-align: center;
+      }
+      figcaption b { color: var(--ink); }
+
+      .wip {
+        display: inline-flex;
+        align-items: center;
+        gap: .55rem;
+        font-family: var(--mono);
+        font-size: .8rem;
+        color: var(--glory-deep);
+        background: rgba(108, 79, 216, .09);
+        border: 1px solid rgba(108, 79, 216, .25);
+        border-radius: 999px;
+        padding: .3rem .85rem;
+      }
+      .wip .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--glory);
+        animation: pulse 1.8s ease-in-out infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { box-shadow: 0 0 0 0 rgba(108, 79, 216, .5); }
+        50% { box-shadow: 0 0 0 6px rgba(108, 79, 216, 0); }
+      }
+
+      h1 {
+        font-size: clamp(2.4rem, 5vw, 3.4rem);
+        font-weight: normal;
+        line-height: 1.1;
+        margin: 1.1rem 0 .4rem;
+        letter-spacing: -.01em;
+      }
+      .byline {
+        font-family: var(--mono);
+        color: var(--muted);
+        font-size: .95rem;
+        margin: 0 0 2rem;
+      }
+      .byline a { color: var(--muted); }
+      .byline a:hover { color: var(--glory); }
+
+      /* ---------- paper-style text ---------- */
+      .abstract {
+        background: rgba(255, 255, 255, .78);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 1.6rem 2rem 1.4rem;
+        box-shadow: 0 1px 0 rgba(29, 26, 43, .03), 0 12px 30px -18px rgba(59, 42, 140, .25);
+      }
+      .abstract h2 {
+        text-align: center;
+        font-size: 1rem;
+        font-weight: bold;
+        margin: 0 0 .6rem;
+      }
+      .abstract p {
+        margin: 0;
+        text-align: justify;
+        hyphens: auto;
+        text-indent: 1.5em;
+      }
+      .abstract p:first-of-type { text-indent: 0; }
+
+      section.paper { margin-top: 2.4rem; }
+      section.paper h3 {
+        font-size: 1.3rem;
+        font-weight: bold;
+        margin: 0 0 .5rem;
+      }
+      section.paper h3 .num { margin-right: .9em; }
+      section.paper p { margin: 0 0 .8rem; text-align: justify; hyphens: auto; }
+
+      sup a { font-size: .75em; }
+
+      .footnotes {
+        margin-top: 2.6rem;
+        padding-top: .8rem;
+        border-top: 1px solid var(--ink);
+        width: 40%;
+        font-size: .82rem;
+        color: var(--muted);
+      }
+      .footnotes p { margin: 0 0 .3rem; white-space: nowrap; }
+
+      /* ---------- footer ---------- */
+      footer {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 2rem 1.5rem 3rem;
+        display: flex;
+        align-items: center;
+        gap: .6rem;
+        font-family: var(--mono);
+        font-size: .85rem;
+        color: var(--muted);
+      }
+      footer svg { width: 18px; height: 18px; }
+
+      @media (max-width: 760px) {
+        main { padding-top: 2.5rem; }
+        .hero { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+        .nav-links { gap: 1rem; }
+        .byline { font-size: .85rem; }
+        figure { max-width: 300px; margin: 0 auto; }
+        .nav-links .soon { display: none; }
+        .abstract { padding: 1.3rem 1.3rem 1.1rem; }
+        .footnotes { width: 70%; }
+      }
+    </style>
   </head>
   <body>
+    <!-- reusable morning glory -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <radialGradient id="glory" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#fff8e6"/>
+          <stop offset="14%" stop-color="#fdf2fb"/>
+          <stop offset="34%" stop-color="#f3d9f2"/>
+          <stop offset="60%" stop-color="#8f74e6"/>
+          <stop offset="100%" stop-color="#3b2a8c"/>
+        </radialGradient>
+        <symbol id="morning-glory" viewBox="-50 -50 100 100">
+          <path fill="url(#glory)"
+            d="M0,-48 Q28,-48 42,-17 Q55,12 30,38 Q8,55 -18,44 Q-48,32 -47,4 Q-46,-30 -20,-43 Q-10,-48 0,-48 Z"/>
+          <g stroke="#ffffff" stroke-opacity=".7" stroke-width="2.2" stroke-linecap="round">
+            <line x1="0" y1="0" x2="0" y2="-40"/>
+            <line x1="0" y1="0" x2="38" y2="-12"/>
+            <line x1="0" y1="0" x2="23" y2="33"/>
+            <line x1="0" y1="0" x2="-23" y2="33"/>
+            <line x1="0" y1="0" x2="-38" y2="-12"/>
+          </g>
+          <circle r="6" fill="#fff4cf"/>
+        </symbol>
+      </defs>
+    </svg>
+
+    <nav>
+      <div class="nav-inner">
+        <a class="brand" href="/">
+          <svg><use href="#morning-glory"/></svg>
+          grammy
+        </a>
+        <div class="nav-links">
+          <a href="#about">about</a>
+          <span class="soon" title="coming soon">projects</span>
+          <span class="soon" title="coming soon">writing</span>
+          <a href="https://github.com/grammy117">github</a>
+          <a href="https://www.linkedin.com/in/graham-anderson-524664268/">linkedin</a>
+        </div>
+      </div>
+    </nav>
+
     <main>
-      <h1>grammy117</h1>
+      <div class="hero">
+        <figure>
+          <div class="portrait">
+            <img src="assets/grammy.jpg" alt="Graham in black oval sunglasses">
+            <svg class="bloom"><use href="#morning-glory"/></svg>
+          </div>
+          <figcaption><b>Figure 1.</b> The author, in sunglasses.</figcaption>
+        </figure>
+
+        <div>
+          <span class="wip"><span class="dot"></span>work in progress &middot; more to come</span>
+
+          <h1>Graham Anderson</h1>
+          <p class="byline">
+            a.k.a. grammy &middot; EECS @ UC Berkeley &middot;
+            <a href="https://github.com/grammy117">github</a> &middot;
+            <a href="https://www.linkedin.com/in/graham-anderson-524664268/">linkedin</a>
+          </p>
+
+          <div class="abstract">
+            <h2>Abstract</h2>
+            <p>
+              Hi, I'm Graham, but most people call me Grammy. I'm a student at UC Berkeley
+              studying Electrical Engineering &amp; Computer Sciences, where I've mostly been
+              spending my time close to the metal: computer architecture, digital design, and
+              getting a RISC-V core through an ASIC flow.
+            </p>
+            <p>
+              This page is a rough first draft. Think of it as a preprint.<sup><a href="#fn1" id="ref1">1</a></sup>
+              Projects, notes, and writing are on the way.
+            </p>
+          </div>
+
+          <section class="paper" id="about">
+            <h3><span class="num">1</span>About</h3>
+            <p>
+              Things I'm into right now: caches, pipelines, and how software ends up as
+              transistors. Outside of that: good sunglasses and purple flowers, morning glories
+              especially.
+            </p>
+            <p>
+              Want to say hi? Reach me on
+              <a href="https://www.linkedin.com/in/graham-anderson-524664268/">LinkedIn</a>.
+            </p>
+          </section>
+
+          <div class="footnotes">
+            <p id="fn1"><sup>1</sup> v0.1, compiled December 2026. <a href="#ref1">&#8617;</a></p>
+          </div>
+        </div>
+      </div>
     </main>
+
+    <footer>
+      <svg><use href="#morning-glory"/></svg>
+      &copy; 2026 Graham Anderson &middot; more soon
+    </footer>
   </body>
 </html>
