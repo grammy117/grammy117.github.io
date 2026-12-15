@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Things I've worked on · grammy</title>
+    <meta name="description" content="Projects by Graham Anderson: merlin, 4D Fabric, UCB-BAR infra, gergo-bt.">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dreampulse/computer-modern-web-font@master/font/Serif/cmun-serif.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dreampulse/computer-modern-web-font@master/font/Typewriter/cmun-typewriter.css">
+    <link rel="stylesheet" href="assets/style.css">
+  </head>
+  <body>
+    <!-- reusable morning glory -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <radialGradient id="glory" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#fff8e6"/>
+          <stop offset="14%" stop-color="#fdf2fb"/>
+          <stop offset="34%" stop-color="#f3d9f2"/>
+          <stop offset="60%" stop-color="#8f74e6"/>
+          <stop offset="100%" stop-color="#3b2a8c"/>
+        </radialGradient>
+        <symbol id="morning-glory" viewBox="-50 -50 100 100">
+          <path fill="url(#glory)"
+            d="M0,-48 Q28,-48 42,-17 Q55,12 30,38 Q8,55 -18,44 Q-48,32 -47,4 Q-46,-30 -20,-43 Q-10,-48 0,-48 Z"/>
+          <g stroke="#ffffff" stroke-opacity=".7" stroke-width="2.2" stroke-linecap="round">
+            <line x1="0" y1="0" x2="0" y2="-40"/>
+            <line x1="0" y1="0" x2="38" y2="-12"/>
+            <line x1="0" y1="0" x2="23" y2="33"/>
+            <line x1="0" y1="0" x2="-23" y2="33"/>
+            <line x1="0" y1="0" x2="-38" y2="-12"/>
+          </g>
+          <circle r="6" fill="#fff4cf"/>
+        </symbol>
+      </defs>
+    </svg>
+
+    <nav>
+      <div class="nav-inner">
+        <a class="brand" href="/">
+          <svg><use href="#morning-glory"/></svg>
+          grammy
+        </a>
+        <div class="nav-links">
+          <a href="/">about</a>
+          <a href="learning.html">learning</a>
+          <a href="work.html" aria-current="page">things i've worked on</a>
+          <span class="soon" title="coming soon">writing</span>
+          <a href="https://github.com/grammy117">github</a>
+          <a href="https://www.linkedin.com/in/graham-anderson-524664268/">linkedin</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="narrow">
+      <header class="page-head">
+        <span class="wip"><span class="dot"></span>work in progress &middot; more to come</span>
+        <h1>Things I've worked on</h1>
+        <p class="lede">Research, infrastructure, and things I've built for fun.</p>
+      </header>
+
+      <section class="paper" id="research">
+        <h3><span class="num">1</span>Research &amp; infrastructure</h3>
+
+        <article class="card project">
+          <figure class="logo">
+            <a href="https://github.com/ucb-bar/merlin"><img src="assets/merlin.png" alt="merlin (MLIR-in) logo: a wizard holding a staff"></a>
+            <figcaption><b>Figure 1.</b> merlin, MLIR-in.</figcaption>
+          </figure>
+          <div>
+            <h4><span class="num">1.1</span>merlin</h4>
+            <div class="tags"><span class="tag">compilers</span><span class="tag">mlir</span><span class="tag">ucb-bar</span></div>
+            <p>
+              A generic pre-silicon compiler generator for UCB-BAR. Given new hardware,
+              merlin derives tests, builds a working compiler for the target, then optimizes
+              its performance, all on shared compiler tooling.
+            </p>
+            <p class="links"><a href="https://github.com/ucb-bar/merlin">github &rarr;</a></p>
+          </div>
+        </article>
+
+        <article class="card project">
+          <figure>
+            <a href="https://theim.web.cern.ch/research/#4d-fabric---mesh-networked-4d-pixel-readout-in-28nm-cmos"><img src="assets/4d-fabric.jpg" alt="Die layout of a 28nm prototype pixel readout ASIC"></a>
+            <figcaption><b>Figure 2.</b> 28nm prototype ASIC. Image from
+              <a href="https://theim.web.cern.ch/research/#4d-fabric---mesh-networked-4d-pixel-readout-in-28nm-cmos">Timon Heim's research page</a>.</figcaption>
+          </figure>
+          <div>
+            <h4><span class="num">1.2</span>4D Fabric</h4>
+            <div class="tags"><span class="tag">asic</span><span class="tag">28nm cmos</span><span class="tag">high-energy physics</span></div>
+            <p>
+              Exploring new architectures for custom high-energy physics readout chips.
+              Instead of the usual column-based readout, pixel cores form a mesh network and
+              hit data routes itself to the chip periphery.
+            </p>
+            <p class="links"><a href="https://theim.web.cern.ch/research/#4d-fabric---mesh-networked-4d-pixel-readout-in-28nm-cmos">project page &rarr;</a></p>
+          </div>
+        </article>
+
+        <article class="card project no-fig">
+          <div>
+            <h4><span class="num">1.3</span>UCB-BAR infrastructure</h4>
+            <div class="tags"><span class="tag">infra</span><span class="tag">exploring</span></div>
+            <p>General infrastructure work around UCB-BAR, plus exploring ideas. :)</p>
+            <p class="links"><a href="https://github.com/ucb-bar">ucb-bar on github &rarr;</a></p>
+          </div>
+        </article>
+      </section>
+
+      <section class="paper" id="fun">
+        <h3><span class="num">2</span>For fun</h3>
+
+        <article class="card project">
+          <figure>
+            <a href="https://github.com/grammy117/gergo-bt"><img src="assets/gergo-bt.jpg" alt="Both halves of a black split keyboard with e-ink screens and rotary knobs"></a>
+            <figcaption><b>Figure 3.</b> gergo-bt, both halves.</figcaption>
+          </figure>
+          <div>
+            <h4><span class="num">2.1</span>gergo-bt</h4>
+            <div class="tags"><span class="tag">keyboards</span><span class="tag">pcb</span><span class="tag">zmk</span></div>
+            <p>
+              A custom 3x5 split Bluetooth keyboard running ZMK, with rotary encoders and
+              e-ink screens. I designed the PCB in KiCad (each half has a nice!nano clone and a
+              nice!view display) and 3D-printed the case.
+            </p>
+            <p class="links">
+              <a href="https://github.com/grammy117/gergo-bt">github &rarr;</a>
+              <a href="https://github.com/gram-117/temper-zmk-config">firmware &rarr;</a>
+            </p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <svg><use href="#morning-glory"/></svg>
+      &copy; 2026 Graham Anderson &middot; more soon
+    </footer>
+  </body>
+</html>
