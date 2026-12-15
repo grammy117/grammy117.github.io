@@ -82,14 +82,14 @@ main {
 }
 
 figure { margin: 0; }
-/* dark maroon profile-style frame (all drawn in the inline SVG) */
+/* ornate purple frame around the photo (inline SVG) */
 .portrait { position: relative; }
 .gm-frame {
   display: block;
   width: 100%;
   height: auto;
   overflow: visible;
-  filter: drop-shadow(0 18px 28px rgba(60, 12, 38, .45)) drop-shadow(0 0 12px rgba(165, 80, 122, .25));
+  filter: drop-shadow(0 18px 28px rgba(40, 20, 100, .4)) drop-shadow(0 0 12px rgba(108, 79, 216, .25));
 }
 .gm-name { font-family: var(--serif); font-size: 21px; font-weight: bold; fill: #f6e9ef; letter-spacing: .02em; }
 .gm-sub { font-family: var(--serif); font-size: 13px; fill: #bfa2b1; }
@@ -164,7 +164,7 @@ h1 {
 }
 .abstract p:first-of-type { text-indent: 0; }
 
-section.paper { margin-top: 2.4rem; }
+section.paper { margin-top: 3rem; }
 section.paper h3 {
   font-size: 1.3rem;
   font-weight: bold;
@@ -314,39 +314,63 @@ section.paper .yt-card p { margin: 0; font-size: .92rem; line-height: 1.45; colo
   table.booktabs td.course { white-space: normal; }
 }
 
-/* ---------- things i've worked on ---------- */
-.project {
+/* ---------- things i've worked on: catalog ---------- */
+.catalog {
   display: grid;
-  grid-template-columns: 300px minmax(0, 1fr);
-  gap: 1.6rem;
-  align-items: start;
-  padding: 1.3rem;
-  margin-bottom: 1.2rem;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.3rem;
 }
-.project.no-fig { grid-template-columns: minmax(0, 1fr); }
-.project figure img {
+.item { display: flex; flex-direction: column; overflow: hidden; scroll-margin-top: 5rem; }
+.thumb {
   display: block;
-  width: 100%;
-  border-radius: 10px;
-  border: 1px solid var(--line);
+  height: 200px;
+  border-bottom: 1px solid var(--line);
+  background: #f3f0fb;
 }
-.project figure.logo img { background: #fff; padding: .8rem 1rem; }
-.project figcaption { margin-top: .6rem; font-size: .8rem; line-height: 1.4; }
-section.paper .project h4 { margin: 0 0 .5rem; font-size: 1.2rem; }
-section.paper .project p { margin-bottom: .6rem; }
-section.paper p.links {
+.thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.thumb.logo { background: #fff; }
+.thumb.logo img { object-fit: contain; padding: 1rem 1.4rem; }
+.thumb.dark { background: #000; }
+.thumb.dark img { object-fit: contain; }
+.thumb.tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .3rem;
+  color: #fff;
+  font-family: var(--mono);
+  background:
+    linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px) 0 0 / 18px 18px,
+    linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px) 0 0 / 18px 18px,
+    linear-gradient(135deg, #2a1b6e, #6c4fd8 60%, #c86fd0);
+}
+.thumb.tile span { font-size: 1.9rem; font-weight: bold; letter-spacing: .02em; }
+.thumb.tile small { font-size: .8rem; opacity: .85; }
+.thumb.tile:hover { text-decoration: none; }
+.item-body { padding: 1.1rem 1.3rem 1.2rem; }
+.item-body h4 { margin: 0 0 .45rem; font-size: 1.25rem; }
+.item-body p { margin: 0 0 .6rem; line-height: 1.5; }
+.item-body p.links {
   display: flex;
   gap: 1.2rem;
   margin: .2rem 0 0;
   font-family: var(--mono);
   font-size: .85rem;
 }
-
-@media (max-width: 760px) {
-  .project { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
-}
+.item-body p.credit { margin: .6rem 0 0; font-size: .75rem; color: var(--muted); }
 
 ul.paper-list { margin: 0 0 .8rem; padding-left: 1.4rem; }
 ul.paper-list li { margin-bottom: .25rem; }
 ul.paper-list li::marker { color: var(--glory); }
-.project { scroll-margin-top: 5rem; }
+
+/* ---------- morning glory vines around the abstract ---------- */
+body { overflow-x: clip; }
+.abstract { position: relative; padding-bottom: 1.8rem; }
+.vine { position: absolute; pointer-events: none; overflow: visible; z-index: 2; }
+.vine-tr { width: 210px; top: -62px; right: -58px; }
+.vine-bl { width: 230px; bottom: -56px; left: -62px; }
+@media (max-width: 760px) {
+  .vine-tr { width: 160px; top: -48px; right: -26px; }
+  .vine-bl { width: 180px; bottom: -44px; left: -34px; }
+}

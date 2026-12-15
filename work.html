@@ -56,80 +56,58 @@
       <header class="page-head">
         <span class="wip"><span class="dot"></span>work in progress &middot; more to come</span>
         <h1>Things I've worked on</h1>
-        <p class="lede">Research, infrastructure, and things I've built for fun.</p>
+        <p class="lede">A running catalog.</p>
       </header>
 
-      <section class="paper" id="research">
-        <h3><span class="num">1</span>Research &amp; infrastructure</h3>
-
-        <article id="merlin" class="card project">
-          <figure class="logo">
-            <a href="https://github.com/ucb-bar/merlin"><img src="assets/merlin.png" alt="merlin (MLIR-in) logo: a wizard holding a staff"></a>
-            <figcaption><b>Figure 1.</b> merlin, MLIR-in.</figcaption>
-          </figure>
-          <div>
-            <h4><span class="num">1.1</span>merlin</h4>
+      <div class="catalog">
+        <article id="merlin" class="card item">
+          <a class="thumb logo" href="https://github.com/ucb-bar/merlin"><img src="assets/merlin.png" alt="merlin (MLIR-in) logo: a wizard holding a staff"></a>
+          <div class="item-body">
+            <h4>merlin</h4>
             <div class="tags"><span class="tag">compilers</span><span class="tag">mlir</span><span class="tag">ucb-bar</span></div>
-            <p>
-              A generic pre-silicon compiler generator for UCB-BAR. Given new hardware,
-              merlin derives tests, builds a working compiler for the target, then optimizes
-              its performance, all on shared compiler tooling.
-            </p>
+            <p>A generic pre-silicon compiler generator for UCB-BAR. Given new hardware, it derives
+              tests, builds a working compiler for the target, then optimizes its performance.</p>
             <p class="links"><a href="https://github.com/ucb-bar/merlin">github &rarr;</a></p>
           </div>
         </article>
 
-        <article id="fabric" class="card project">
-          <figure>
-            <a href="https://theim.web.cern.ch/research/#4d-fabric---mesh-networked-4d-pixel-readout-in-28nm-cmos"><img src="assets/4d-fabric.jpg" alt="Die layout of a 28nm prototype pixel readout ASIC"></a>
-            <figcaption><b>Figure 2.</b> 28nm prototype ASIC. Image from
-              <a href="https://theim.web.cern.ch/research/#4d-fabric---mesh-networked-4d-pixel-readout-in-28nm-cmos">Timon Heim's research page</a>.</figcaption>
-          </figure>
-          <div>
-            <h4><span class="num">1.2</span>4D Fabric</h4>
+        <article id="fabric" class="card item">
+          <a class="thumb dark" href="https://theim.web.cern.ch/research/#4d-fabric---mesh-networked-4d-pixel-readout-in-28nm-cmos"><img src="assets/4d-fabric.jpg" alt="Die layout of a 28nm prototype pixel readout ASIC"></a>
+          <div class="item-body">
+            <h4>4D Fabric</h4>
             <div class="tags"><span class="tag">asic</span><span class="tag">28nm cmos</span><span class="tag">high-energy physics</span></div>
-            <p>
-              Exploring new architectures for custom high-energy physics readout chips.
-              Instead of the usual column-based readout, pixel cores form a mesh network and
-              hit data routes itself to the chip periphery.
-            </p>
+            <p>Exploring new architectures for custom high-energy physics readout chips: pixel cores
+              form a mesh network and hit data routes itself to the chip periphery.</p>
             <p class="links"><a href="https://theim.web.cern.ch/research/#4d-fabric---mesh-networked-4d-pixel-readout-in-28nm-cmos">project page &rarr;</a></p>
+            <p class="credit">Image: 28nm prototype ASIC, from <a href="https://theim.web.cern.ch/research/#4d-fabric---mesh-networked-4d-pixel-readout-in-28nm-cmos">Timon Heim's research page</a>.</p>
           </div>
         </article>
 
-        <article id="ucb-bar" class="card project no-fig">
-          <div>
-            <h4><span class="num">1.3</span>UCB-BAR infrastructure</h4>
-            <div class="tags"><span class="tag">infra</span><span class="tag">exploring</span></div>
-            <p>General infrastructure work around UCB-BAR, plus exploring ideas. :)</p>
+        <article id="ucb-bar" class="card item">
+          <a class="thumb tile" href="https://github.com/ucb-bar"><span>ucb-bar</span><small>Berkeley Architecture Research</small></a>
+          <div class="item-body">
+            <h4>UCB-BAR infrastructure</h4>
+            <div class="tags"><span class="tag">infra</span><span class="tag">computer arch</span><span class="tag">exploring</span></div>
+            <p>General infrastructure work for UCB-BAR, Berkeley's computer architecture research
+              lab, plus exploring ideas. :)</p>
             <p class="links"><a href="https://github.com/ucb-bar">ucb-bar on github &rarr;</a></p>
           </div>
         </article>
-      </section>
 
-      <section class="paper" id="fun">
-        <h3><span class="num">2</span>For fun</h3>
-
-        <article id="gergo-bt" class="card project">
-          <figure>
-            <a href="https://github.com/grammy117/gergo-bt"><img src="assets/gergo-bt.jpg" alt="Both halves of a black split keyboard with e-ink screens and rotary knobs"></a>
-            <figcaption><b>Figure 3.</b> gergo-bt, both halves.</figcaption>
-          </figure>
-          <div>
-            <h4><span class="num">2.1</span>gergo-bt</h4>
+        <article id="gergo-bt" class="card item">
+          <a class="thumb" href="https://github.com/grammy117/gergo-bt"><img src="assets/gergo-bt.jpg" alt="Both halves of a black split keyboard with e-ink screens and rotary knobs"></a>
+          <div class="item-body">
+            <h4>gergo-bt</h4>
             <div class="tags"><span class="tag">keyboards</span><span class="tag">pcb</span><span class="tag">zmk</span></div>
-            <p>
-              A custom 3x5 split Bluetooth keyboard running ZMK, with rotary encoders and
-              e-ink screens. I designed the PCB in KiCad (each half has a nice!nano clone and a
-              nice!view display) and 3D-printed the case.
-            </p>
+            <p>A custom 3x5 split Bluetooth keyboard running ZMK, with rotary encoders and e-ink
+              screens. KiCad PCB with nice!nano clones and nice!view displays, 3D-printed case.</p>
             <p class="links">
               <a href="https://github.com/grammy117/gergo-bt">github &rarr;</a>
               <a href="https://github.com/gram-117/temper-zmk-config">firmware &rarr;</a>
             </p>
           </div>
         </article>
-      </section>
+      </div>
     </main>
 
     <footer>
